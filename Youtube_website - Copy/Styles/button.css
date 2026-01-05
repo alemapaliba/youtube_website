@@ -1,0 +1,66 @@
+
+  .SUBSCRIPE{
+    background-color: rgb(200, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 2;
+    cursor: pointer;
+    margin-right: 8px;
+    margin-left: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    transition: opacity 0.15s;
+    vertical-align: top;
+  }
+  .SUBSCRIPE:hover{
+    opacity: 0.8;
+  }
+  .SUBSCRIPE:active{
+    opacity: 0.5;
+  }
+  .JOIN{
+    background-color: white;
+    border-color: rgb(41, 118, 211);
+    border-style: solid;
+    border-width: 1px;
+    color: rgb(41, 118, 211);
+    padding-left: 30px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: background-color 0.15s, color 0.15s;
+    vertical-align: top;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .JOIN:hover{
+    background-color:rgb(41, 118, 211) ;
+    color: white;
+  }
+  .JOIN:active{
+    opacity: 0.7;
+  }
+  .Tweet{
+    background-color: rgb(41, 118, 211);
+    color: white;
+    border: none;
+    border-radius: 18px;
+    height: 36px;
+    width: 70px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.15s;
+    vertical-align: top;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .Tweet:hover{
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.15);
+  }
